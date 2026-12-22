@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+$body-bg: #1f1f1f;
+$body-color: #dcdcdc;
+$link-color: #7fb4e6;
+$primary: #7fb4e6;
+$border-color: #3d3d3d;
+$sidebar-bg: #181818;
+$sidebar-fg: #bdbdbd;
+$sidebar-hl: #7fb4e6;
+$input-bg: #1f1f1f;
+$input-color: #dcdcdc;
+
+/*-- scss:rules --*/
+/* схемы: светлые линии на тёмном фоне */
+main figure.quarto-float-fig img { filter: invert(0.88); border-color: #d0d0d0; }

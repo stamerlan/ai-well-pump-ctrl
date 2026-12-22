@@ -1,0 +1,17 @@
+<div class="panel-footer">
+  <a href="kontroller-nasosa.pdf" download="kontroller-nasosa.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Скачать PDF</a>
+</div>
+<script>
+(() => {
+  // низ левой панели: ссылка на PDF и переключатель темы
+  const sidebar = document.querySelector("#quarto-sidebar");
+  const footer = document.querySelector(".panel-footer");
+  sidebar.append(footer);
+  footer.append(sidebar.querySelector(".quarto-color-scheme-toggle"));
+  // на телефоне закрыть панель после выбора раздела
+  sidebar.querySelectorAll("#TOC a").forEach((a) => a.addEventListener("click", () => {
+    const button = document.querySelector(".quarto-secondary-nav button.quarto-btn-toggle");
+    if (button && button.offsetParent && sidebar.classList.contains("show")) button.click();
+  }));
+})();
+</script>

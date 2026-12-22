@@ -1,0 +1,58 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif !default;
+$headings-font-weight: 600 !default;
+$h1-font-size: 1.9rem !default;
+$h2-font-size: 1.5rem !default;
+$border-radius: 3px !default;
+$link-decoration: none !default;
+
+/*-- scss:rules --*/
+main { line-height: 1.6; }
+main h1.title { font-size: 2.3rem; margin-bottom: 1rem; }
+main h1, main h2, main h3 { border-bottom: 0; }
+main section.level1 > h1 { margin-top: 3rem; padding-bottom: 0.4rem; border-bottom: 1px solid $border-color; }
+main .header-section-number { margin-right: 0.3em; }
+.header-section-number { color: inherit !important; }
+
+/* панель слева */
+#quarto-sidebar { border-right: 1px solid $border-color; }
+#quarto-sidebar .sidebar-title a { font-size: 1.1rem; font-weight: 600; }
+#quarto-sidebar nav[role="doc-toc"] { padding-left: 0; }
+#quarto-sidebar nav[role="doc-toc"] ul a { font-size: 0.92rem; line-height: 1.35; padding-top: 0.25rem; padding-bottom: 0.25rem; }
+
+/* низ панели всегда на виду, оглавление прокручивается под ним */
+#quarto-sidebar.show { display: flex; flex-direction: column; justify-content: flex-start; padding-bottom: 0; }
+@media (min-width: 992px) {
+  #quarto-sidebar { display: flex; flex-direction: column; justify-content: flex-start; padding-bottom: 0; }
+}
+@media (max-width: 991.98px) {
+  #quarto-sidebar { bottom: 0; height: auto !important; min-height: 0 !important; }
+  #quarto-sidebar .sidebar-menu-container { padding-bottom: 0; margin-bottom: 1rem; }
+}
+#quarto-sidebar > * { flex: none; }
+.panel-footer {
+  position: sticky; bottom: 0; z-index: 1021; margin-top: auto; padding: 0.7rem 0;
+  display: flex; align-items: center; justify-content: space-between;
+  background: $sidebar-bg; border-top: 1px solid $border-color; font-size: 0.92rem;
+}
+.panel-footer a { color: $sidebar-fg; }
+.panel-footer a:hover { color: $sidebar-hl; }
+.panel-footer button { padding: 0.25rem; }
+
+/* на телефоне оглавление остаётся в той же панели */
+#quarto-sidebar nav#TOC, #quarto-sidebar nav#TOC ul.collapse { display: block !important; }
+
+/* рисунки и таблицы */
+main figure.quarto-float-fig img { border: 1px solid $border-color; padding: 0.75rem; background: #fff; }
+main figure figcaption { color: inherit; font-size: 0.95rem; text-align: center; }
+main figure.quarto-float-tbl > figcaption.quarto-float-caption { text-align: left; }
+main table { font-size: 0.95rem; }
+main table > :not(caption) > * > * { border: 1px solid $border-color; padding: 0.4rem 0.6rem; }
+
+@media (max-width: 600px) {
+  main h1.title { font-size: 1.9rem; }
+  main table { font-size: 0.85rem; hyphens: auto; }
+  main table col { width: auto !important; }
+  main table > :not(caption) > * > * { padding: 0.3rem; }
+  main figure.quarto-float-fig img { padding: 0.25rem; }
+}

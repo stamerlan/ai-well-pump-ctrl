@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+website:
+  title: "Контроллер насоса"
+  sidebar:
+    style: docked
+    search: true
+    contents:
+      - text: "Описание"
+        href: index.qmd
+lang: ru
+number-sections: true
+crossref:
+  chapters: true
+  title-delim: "&nbsp;—"
+  fig-title: "Рисунок"
+  fig-prefix: "рисунке"
+  tbl-title: "Таблица"
+  tbl-prefix: "таблице"
+format:
+  html:
+    theme:
+      light: [default, site/light.scss, site/base.scss]
+      dark: [default, site/dark.scss, site/base.scss]
+    grid:
+      sidebar-width: 290px
+      body-width: 860px
+      margin-width: 60px
+    include-after-body: site/panel.html
+    toc: true
+    toc-location: left
+    toc-title: "Содержание"
+    toc-depth: 2
+    toc-expand: true
+    lightbox: true
+    format-links: false
