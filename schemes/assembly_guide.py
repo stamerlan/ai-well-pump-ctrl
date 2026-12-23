@@ -199,7 +199,7 @@ def mains():
     y = 151
     for x, colour, dash, t in ((4, BROWN, None, "коричневый"), (48, BLUE, "2.2 1", "синий"), (82, GREEN, "3 1 1 1", "жёлто-зелёный")):
         s.path(f"M{x} {y}h12", 0.7, dash, stroke=colour); s.text(x + 14, y + 1.2, t, 3)
-    s.text(127, y + 1.2, "1–13: номера на листе 2", 3)
+    s.text(127, y + 1.2, "1–13: номера проводов", 3)
     s.save("guide-mains.svg")
 
 
