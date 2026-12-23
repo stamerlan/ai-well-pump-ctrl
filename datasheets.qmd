@@ -16,7 +16,8 @@ number-offset: 103
 | KT1 | [DH48S-1Z.pdf](datasheets/DH48S-1Z.pdf) | Инструкция Finglai на такой же таймер, у OMCH своей не нашлось | [finglai.com](https://www.finglai.com/att/comp/fl-en/relays/time-relays/DH48S/DH48S.pdf) |
 | SL1, SL2, SL4 | [SEN-SSI45.pdf](datasheets/SEN-SSI45.pdf) | Паспорт датчика Saier, образец | [robu.in](https://robu.in/wp-content/uploads/2024/05/44.SEN-SSI45-Techical-paramenter.pdf) |
 | SL3 | [FS-3.pdf](datasheets/FS-3.pdf) | Руководство UNIPUMP | [dn.ru](https://dn.ru/storage/certificates/unipump/avtomatika/passport-unipump-fs.pdf) |
-| XP3, XS3, XP4, XS4 | [SP13.pdf](datasheets/SP13.pdf) | Каталог Weipu на разъёмы SP13 | [farnell.com](https://www.farnell.com/datasheets/3165736.pdf) |
+| XP3, XS3, XP4, XS4 | [SP13.pdf](datasheets/SP13.pdf) | Описание PRO-ELEC на разъёмы Weipu SP13 | [farnell.com](https://www.farnell.com/datasheets/3165736.pdf) |
+| XP2, XS2 | Не скопирован | Каталог Weipu на разъёмы SP17: контакты, отверстие с двумя лысками | [in2connect.uk.com](https://www.in2connect.uk.com/wp-content/uploads/2021/11/Weipu-SP17-Series.pdf) |
 | G1 | [HDR-15-12.pdf](datasheets/HDR-15-12.pdf) | Описание Mean Well на серию HDR-15 | [meanwell.com](https://www.meanwell.com/Upload/PDF/HDR-15/HDR-15-SPEC.PDF) |
 | M1 | [BV-0,12-40.pdf](datasheets/BV-0,12-40.pdf) | Руководство на насосы «Ручеёк» и «Малыш-М» БВ 0,12-40 | [voltar.com.ua](https://voltar.com.ua/uploads/files/document/RUCHEEK.pdf) |
 | VD1, VD2 | [1N4007.pdf](datasheets/1N4007.pdf) | Описание onsemi на диоды 1N4001--1N4007 | [onsemi.com](https://www.onsemi.com/pdf/datasheet/1n4001-d.pdf) |

@@ -13,14 +13,14 @@ number-offset: 100
 
 | Обозн. | Наименование | Характеристики для замены | Кол. | Сумма | Ссылка |
 |:-----|:-------------|:------------------|:--:|--:|:------|
-| KT1 | Таймер OMCH DH48S-1Z, вариант DC12V, с колодкой | Питание 12 В постоянного тока, задержка до 30 мин и больше, вход «пауза», сброс при отключении питания. Не циклический: DH48S-S не подходит | 1 | 36 | [AliExpress](https://pl.aliexpress.com/item/1005010405318409.html) |
+| KT1 | Таймер OMCH DH48S-1Z, вариант DC12V, с колодкой | Питание 12 В постоянного тока, задержка до 30 мин и больше, вход «пауза», сброс при отключении питания. Не циклический: DH48S-S не подходит. Страница магазина открывается на DH48S-S: выберите вариант DH48S-1Z DC12V и проверьте надпись на корпусе полученного таймера | 1 | 36 | [AliExpress](https://pl.aliexpress.com/item/1005010405318409.html) |
 | K1, K4 | Реле MY4NJ, вариант DC12V, с колодкой PYF14A (1 запасное) | Катушка 12 В постоянного тока, не меньше двух переключающих контактов, колодка на DIN-рейку | 3 | 36 | [AliExpress](https://pl.aliexpress.com/item/1005001727828377.html) |
 | SL1, SL2, SL4 | Датчик уровня из нержавеющей стали, 45 мм (2 запасных) | Вертикальный, геркон, поплавок с магнитом можно перевернуть, резьба M10, контакт от 0,5 А при 24 В | 5 | 65 | [AliExpress](https://pl.aliexpress.com/item/33004754249.html) |
 | SL3 | Поплавковый выключатель UNIPUMP FS-3, 3 м | Поплавок на кабеле, работает на наполнение: внизу контакт замкнут, вверху разомкнут. Кабель 3 м, груз в комплекте | 1 | 32 | [deal.by](https://deal.by/p189170541-poplavkovyj-vyklyuchatel-unipump.html) |
 | G1 | Блок питания Mean Well HDR-15-12 | Вход 220 В, выход 12 В, не меньше 1,25 А, на DIN-рейку, без заземления | 1 | 37 | [12v.by](https://12v.by/p230331659-blok-pitaniya-din.html) |
-| XP2, XS2 | Разъём SP17, 3 контакта: вилка на кабель и гнездо на панель | IP68, на кабеле штыри, на панели гнёзда, кабель 6--10 мм, пайка, с крышкой | 1 | -- | [AliExpress](https://www.aliexpress.us/item/3256804058985695.html) |
-| XP3, XS3 | Разъём SP13, 2 контакта: вилка на кабель и гнездо на панель | То же, кабель 5--8 мм (исполнение II) | 1 | -- | [AliExpress](https://www.aliexpress.us/item/3256805831963162.html) |
-| XP4, XS4 | Разъём SP13, 4 контакта: вилка на кабель и гнездо на панель | То же, кабель 5--8 мм (исполнение II) | 1 | -- | [AliExpress](https://www.aliexpress.us/item/3256805831963162.html) |
+| XP2, XS2 | Разъём SP17, 3 контакта: вилка на кабель и гнездо на панель (у Weipu SP1710/P3 и SP1712/S3) | IP68, на кабеле штыри, на панели гнёзда, кабель 6--10 мм, пайка, с крышкой | 1 | -- | [AliExpress](https://www.aliexpress.us/item/3256804058985695.html) |
+| XP3, XS3 | Разъём SP13, 2 контакта: вилка на кабель и гнездо на панель (у Weipu SP1310/P2IIC и SP1312/S2C) | То же, кабель 5--8 мм (исполнение II) | 1 | -- | [AliExpress](https://www.aliexpress.us/item/3256805831963162.html) |
+| XP4, XS4 | Разъём SP13, 4 контакта: вилка на кабель и гнездо на панель (у Weipu SP1310/P4IIC и SP1312/S4C) | То же, кабель 5--8 мм (исполнение II) | 1 | -- | [AliExpress](https://www.aliexpress.us/item/3256805831963162.html) |
 | VD1, VD2 | Диод 1N4007 (3 запасных) | 1 А, любой из 1N4001--1N4007 | 5 | -- | Любой магазин |
 | | **Итого без разъёмов и диодов** | | | **206** | |
 
@@ -41,14 +41,14 @@ number-offset: 100
 | -- | Вилка на кабель ЭРА VX10-B-IP44 | 16 А, 230 В, IP44, разборная | 1 | 7 | [21vek.by](https://www.21vek.by/electric_plugs/vx10bip440055414_era.html) |
 | -- | Розетка на кабель Stekker Одри RST16-21-44 | 16 А, 230 В, IP44, с крышкой, разборная | 1 | 8 | [21vek.by](https://www.21vek.by/electric_plugs/rst16214432751_stekker_10695095.html) |
 | -- | DIN-рейка EKF adr-1.0 | Ширина 35 мм, длина 1 м, сталь | 1 | 7 | [21vek.by](https://www.21vek.by/enclosure_accessories/adr10_ekf.html) |
-| -- | Клемма EKF plc-jxb-st-1.5-3 | На DIN-рейку, провод 0,75 и 1,5 мм², от 10 А, 230 В | 16 | 92 | [21vek.by](https://www.21vek.by/screw_terminals/plcjxbst153_ekf_9562943.html) |
+| -- | Клемма EKF plc-jxb-st-1.5-3 | На DIN-рейку, пружинная, 3 зажима, в каждый один провод 0,75 или 1,5 мм², от 10 А, 230 В. Число зажимов проверить при заказе: на семи клеммах XT2 сходятся по три провода. Жёлто-зелёную «pen» не брать: она соединяет провод с рейкой | 16 | 92 | [21vek.by](https://www.21vek.by/screw_terminals/plcjxbst153_ekf_9562943.html) |
 | | **Итого** | | | **661** | |
 
 : Вторая очередь, цены в BYN {#tbl-order-2 tbl-colwidths="[10,25,35,6,10,14]"}
 
 Клеммы нужны для проводов, которые выходят из коробки: 6 на 220 В и 7 на 12 В. Ещё 3 клеммы соединяют общий провод 0 В внутри коробки.
 
-Если взять УЗО IEK из [таблицы](parts.qmd#tbl-alt-protection), вторая очередь станет дешевле на 167 BYN, но сначала нужно убедиться, что оно электромеханическое.
+Если взять УЗО IEK из [таблицы](parts.qmd#tbl-alt-protection), вторая очередь станет дешевле на 167 BYN. Сначала нужно убедиться, что оно электромеханическое, и найти его в магазине, который продаёт частным лицам.
 
 ## Монтаж коробки
 
@@ -56,26 +56,27 @@ number-offset: 100
 
 | Наименование | Характеристики для замены | Кол. | Сумма | Ссылка |
 |:-------------|:------------------|:--:|--:|:------|
-| Короб перфорированный 25×40 | Ширина 25 мм, высота 40 мм, ПВХ, с крышкой. Нужно 1,3 м, продают по 2 м | 2 м | 19 | [alfateh.by](https://alfateh.by/korob-perforirovannyy-seryy-rl6-25x40-mm-shirina-kryshki-kh-glubina-koroba-l-2m-902732-p) |
+| Короб перфорированный 25×40 | Ширина 25 мм, высота 40 мм, ПВХ, с крышкой. Нужно 1,22 м, продают по 2 м | 2 м | 19 | [alfateh.by](https://alfateh.by/korob-perforirovannyy-seryy-rl6-25x40-mm-shirina-kryshki-kh-glubina-koroba-l-2m-902732-p) |
 | Провод ПуГВ 1×0,75 белый | Гибкий медный, для цепей 12 В | 13 м | 8 | [wsd.by](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh0-75-bel/) |
-| Провод ПуГВ 1×1,5: коричневый 2 м, синий 2 м, жёлто-зелёный 1 м | Гибкий медный, для цепей 220 В | 5 м | 5 | wsd.by: [коричневый](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh1-5-korichnevyy/), [синий](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh1-5-sin/), [жёлто-зелёный](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh1-5-zhel-zel/) |
+| Провод ПуГВ 1×1,5: коричневый 4 м, синий 4 м, жёлто-зелёный 1 м | Гибкий медный, для цепей 220 В. Провода идут в обход, через левый короб, поэтому их больше, чем кажется | 9 м | 10 | wsd.by: [коричневый](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh1-5-korichnevyy/), [синий](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh1-5-sin/), [жёлто-зелёный](https://wsd.by/catalog/kabel-provod-shnur/pugv-pv-3-provod-ustanovochnyy-mednyy-mnogoprovolochnyy/provod-pugv-1kh1-5-zhel-zel/) |
 | Наконечник НШВИ 0,75--8, КВТ | На провод 0,75 мм², втулка 8 мм. Нужно 70 | 100 | 2 | [letra.by](https://letra.by/79436-nak-k-shtyirevoj-nshvi-075-8-100sht-kvt) |
 | Наконечник НШВИ 1,5--8, КВТ | На провод 1,5 мм², втулка 8 мм. Нужно 40 | 100 | 4 | [letra.by](https://letra.by/elektromontazhnyie-izdeliya/kabelnyie-nakonechniki-gilzyi-szhimyi/vtulochnyie-nakonechniki-nshv-nshvi-nshvi2/79440-nak-k-shtyirevoj-nshvi-15-8-100sht-kvt) |
-| Упор концевой Rexant 12-2901-10 | На DIN-рейку 35 мм. Нужно 4 | 10 | 10 | [21vek.by](https://www.21vek.by/enclosure_accessories/12290110_rexant.html) |
+| Наконечник двойной НШВИ(2) 0,75--8 и 1,5--8 | Для двух проводов под одним винтом: K2:1, K2:3, K2:A1, K3:A2, K4:1, K4:9. Нужен, только если два обычных наконечника не входят в зажим | по 4 | -- | Любой магазин |
+| Упор концевой Rexant 12-2901-10 | На DIN-рейку 35 мм. Нужно 3 | 10 | 10 | [21vek.by](https://www.21vek.by/enclosure_accessories/12290110_rexant.html) |
 | Заглушка EKF sak-st-1.5/2.5-3 | Для клемм plc-jxb-st-1.5-3 | 2 | -- | [elektroplus.by](https://elektroplus.by/p236326797-zaglushka-dlya-1525.html) |
-| Метки с номерами цепей | По две на провод. Можно подписать белую изоленту перманентным маркером | 74 | -- | Любой магазин |
+| Метки с номерами цепей | По две на каждый из 44 проводов внутри коробки. Можно подписать белую изоленту перманентным маркером | 88 | -- | Любой магазин |
 | Трубка ПВХ ТВ-40, 4 мм | Внутри 4 мм | 1 м | 1 | [6element.by](https://6element.by/truby-pvh-metallorukav/termousadka-i-kembrik/kembrik/trubka-tv-40-pvh-d4mm-kembrik-m-rexant-49-5004/) |
 | Термоусадка, набор Rexant 29-0104 | Диаметр 2 мм, красная и синяя, по 10 см. Для выводов диодов | 1 | 5 | [21vek.by](https://www.21vek.by/heat_shrink_tubing/290104_rexant.html) |
 | Термоусадка, набор Rexant 29-0101 | Диаметр 3 мм, 30 см. Для пайки разъёмов | 1 | 4 | [21vek.by](https://www.21vek.by/heat_shrink_tubing/290101_rexant.html) |
 | Уголок крепёжный Металлист 40×40×40×2 | Сталь 2 мм, для кронштейнов | 2 | 10 | [21vek.by](https://www.21vek.by/perforated_fasteners/40x40x40x20_metallist_01.html) |
 | Уплотнитель самоклеящийся 3×40 мм | Резина EPDM толщиной 3 мм. Нужно 0,1 м | 1 м | 3 | [domss.by](https://domss.by/p106378521-uplotnitel-samokleyaschijsya-3h40mm.html) |
 | Винт М4×10, DIN 7985 | Оцинкованный. Нужно 4 | 10 | 1 | [21vek.by](https://www.21vek.by/bolts_studs/din79854x10103009_techkrep_10763975.html) |
-| Винт М4×16, DIN 7985 | Оцинкованный. Нужно 4 | 20 | 2 | [21vek.by](https://www.21vek.by/bolts_studs/din79854x16103010_techkrep_10763976.html) |
+| Винт М4×20, DIN 7985 | Оцинкованный, для кронштейнов. Нужно 4. Винт М4×16 короток: уголок, резина, стенка, шайбы и гайка вместе дают 15--16 мм | 4 | -- | Любой магазин |
 | Гайка М4, DIN 985 | Самоконтрящаяся, подойдёт и обычная. Нужно 8 | 20 | 1 | [21vek.by](https://www.21vek.by/nuts_washers/din9854103029_techkrep_10763998.html) |
 | Шайба 4, DIN 125 | Плоская, оцинкованная. Нужно 12 | 30 | -- | [oma.by](https://www.oma.by/shayba-ploskaya-diametr-4-otsinkovannaya-30-shtuk-1-200019-p) |
 | Винт М4×12 полиамидный с гайкой | Только пластиковый: он стоит рядом с проводами 220 В | 12 | -- | [AliExpress](https://www.aliexpress.com/w/wholesale-m4-plastic-screw.html) |
 | Шуруп 5×50 с дюбелем | Головка 10 мм, не потайная. Дюбель по материалу стены | 2 | -- | Любой магазин |
-| **Итого без позиций с прочерком** | | | **75** | |
+| **Итого без позиций с прочерком** | | | **78** | |
 
 : Монтаж коробки, цены в BYN {#tbl-order-box tbl-colwidths="[27,33,8,9,23]"}
 
@@ -83,7 +84,7 @@ number-offset: 100
 
 ## После измерений
 
-Позиции из таблицы&nbsp;[-@tbl-order-3] пока не заказывайте: длина и размеры станут известны весной. Количество указано предположительно, поэтому общей суммы нет.
+Позиции из таблицы&nbsp;[-@tbl-order-3] пока не заказывайте: длина и размеры станут известны весной. Количество указано предположительно, поэтому общей суммы нет. Провод ПВС 3×1,5 и кабельные вводы MG 20 нужны уже при сборке коробки: их заказывают вместе со второй очередью, как только выбрано место на веранде.
 
 | Наименование | Характеристики для замены | Кол. | Цена | Что измерить | Ссылка |
 |:-------------|:--------------|:---:|:---:|:-----------|:------|

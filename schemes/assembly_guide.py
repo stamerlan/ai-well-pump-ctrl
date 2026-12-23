@@ -3,7 +3,7 @@
 Запуск: python assembly_guide.py
 Размеры в миллиметрах. Места деталей, короба и список проводов берутся из assembly.py.
 """
-from assembly import CELL, CLIP, DUCTS, MAINS, PARTS, XT_H, View
+from assembly import CELL, CLIP, DUCTS, MAINS, PARTS, RAILS, XT_H, View
 from draw import THIN, Sheet, decision, flow, pipe, process, water
 
 BROWN, BLUE, GREEN = "#8a4b14", "#1f5fbf", "#3c8a2e"
@@ -31,7 +31,7 @@ def stages():
     flow(s, (x, 136), (x, 143)); process(s, x, 150, 76, 14, "6. Включить без насоса,", "вместо него лампа")
     flow(s, (x, 157), (x, 164)); process(s, x, 171, 76, 14, "7. Испытать с насосом", "в ёмкости с водой")
     flow(s, (x, 178), (x, 185)); process(s, x, 192, 76, 14, "8. Установить на месте", "и настроить")
-    process(s, side, 104, 62, 14, "Измерить бочку, колодец,", "заказать кабели")
+    process(s, side, 104, 62, 14, "Измерить бочку, колодец,", "заказать кабели датчиков")
     flow(s, (side, 111), (side, 118.5), (x, 118.5))
     for tx, ty, t in ((x + 38, 35, "нет"), (x + 3, 56, "да")):
         s.text(tx, ty, t, 3)
@@ -138,16 +138,16 @@ def pin(name):
 
 def mains():
     k = 0.85
-    s = Sheet(0, 5, 184, 150, "Провода 220 В на панели")
-    v = View(s, 1, 6 - 150 * k, k)
+    s = Sheet(0, 5, 184, 164, "Провода 220 В на панели")
+    v = View(s, 1, 6 - 164 * k, k)
+    axis = RAILS[1][1]
     for x, y, w, h, t, _ in DUCTS[3:]:
         v.box(x, y, w, h, THIN, "#f2f2f2")
-    v.box(29, 214.5, 184, 35, THIN)
+    v.box(RAILS[1][0], axis - 17.5, RAILS[1][2], 35, THIN)
     for ref in ("XT1", "QF1", "QF2", "K2", "K3", "G1"):
         x, w, h, axis = PARTS[ref]
         if ref == "XT1":
-            for u in (x, x + w - CLIP):
-                v.box(u, axis - 22, CLIP, 44, THIN)
+            v.box(x, axis - 22, CLIP, 44, THIN)
             for i in range(6):
                 v.box(x + CLIP + CELL * i, axis - h / 2, CELL, h, THIN)
                 v.label(x + CLIP + CELL * (i + 0.5), axis - h / 2 + 13, str(i + 1), 2.5)
@@ -157,10 +157,10 @@ def mains():
         v.label(x + w / 2, axis, ref, 3.5 if ref != "G1" else 3)
     # дорожки: в верхнем коробе, в левом, в нижнем
     order = (11, 12, 3, 4, 5, 6, 9, 10, 7, 8)
-    top = {1: 175, 2: 172.8}
-    top.update({n: 170.6 - 1.9 * i for i, n in enumerate(order)})
-    left = {n: 25 - 2.2 * i for i, n in enumerate(order)}
-    low = {n: 289 + 2.2 * i for i, n in enumerate(order)}
+    top = {1: 189, 2: 186.8}
+    top.update({n: 184.6 - 1.9 * i for i, n in enumerate(order)})
+    left = {n: 26 - 1.4 * i for i, n in enumerate(order)}  # правее винта панели в нижнем левом углу
+    low = {n: 320 + 2.2 * i for i, n in enumerate(order)}
     shift = {(5, "K2:1"): -1.5, (7, "K2:1"): 1.5, (6, "K2:3"): -1.5, (8, "K2:3"): 1.5}
     ends = []
     for n, (net, a, b, colour) in enumerate(MAINS, 1):
@@ -182,21 +182,21 @@ def mains():
             ends.append((n, x, y, 1 if side > 0 else -1))
     # номера проводов
     for n, x, y, side in ends:
-        ty = 283 if side > 0 else {1: 185.2, 11: 185.2, 2: 188.9, 12: 188.9, 13: 192}[n] if x < 70 else 181.5
+        ty = 304 if side > 0 else {1: 206.2, 11: 206.2, 2: 209.9, 12: 209.9, 13: 213}[n] if x < 63 else 195.5
         px, py = v.at(x, ty)
         w = 2.2 * len(str(n)) + 0.8
         s.rect(px - w / 2, py - 1.7, w, 3.4, 0, "#fff"); s.text(px, py + 1.25, str(n), 2.5, "middle")
     # кабели вилки и розетки
     x0 = PARTS["XT1"][0] + CLIP
-    yb = 232 + XT_H / 2 - 5
+    yb = axis + XT_H / 2 - 5
     for i in range(6):
-        v.line((x0 + CELL * (i + 0.5), yb), (x0 + CELL * (i + 0.5), 276), w=0.55)
+        v.line((x0 + CELL * (i + 0.5), yb), (x0 + CELL * (i + 0.5), 308), w=0.55)
         s.dot(*v.at(x0 + CELL * (i + 0.5), yb), 0.9)
     for i, t in ((0, "XP1"), (3, "XS1")):
-        px, py = v.at(x0 + CELL * (i + 1.5), 281.5)
-        s.line(v.at(x0 + CELL * (i + 0.3), 276), v.at(x0 + CELL * (i + 2.7), 276), w=0.55)
+        px, py = v.at(x0 + CELL * (i + 1.5), 313.5)
+        s.line(v.at(x0 + CELL * (i + 0.3), 308), v.at(x0 + CELL * (i + 2.7), 308), w=0.55)
         s.text(px, py, t, 2.8, "middle")
-    y = 151
+    y = 165
     for x, colour, dash, t in ((4, BROWN, None, "коричневый"), (48, BLUE, "2.2 1", "синий"), (82, GREEN, "3 1 1 1", "жёлто-зелёный")):
         s.path(f"M{x} {y}h12", 0.7, dash, stroke=colour); s.text(x + 14, y + 1.2, t, 3)
     s.text(127, y + 1.2, "1–13: номера проводов", 3)

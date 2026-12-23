@@ -175,7 +175,7 @@ def timer():
     v.box(0, 0, 48, 48, GREY, 2); v.box(3, 3, 42, 19, "#3a1414")
     s.text(*v.at(24, 17.5), "0000", 7.5, "middle"); s.items[-1] = s.items[-1].replace('fill="#000"', 'fill="#ff5a4d"')
     v.box(5, 26, 38, 15, DARK)
-    for i, t in enumerate("00H30"):
+    for i, t in enumerate("30M00"):
         v.box(7.5 + 7 * i, 29.5, 5, 8, WHITE); v.text(10 + 7 * i, 35.6, t, 2.4)
     v.text(24, 46, "DH48S-1Z", 1.8)
     v.width(0, 48, -5, "48"); v.height(0, 48, -5, "48")
