@@ -1,9 +1,9 @@
-"""Рисует рисунки инструкции по сборке: этапы, проверка на столе, провода 220 В, концы проводов, датчики.
+"""Рисует рисунки инструкции по сборке: этапы, проверка на столе, провода 220 В, датчики.
 
 Запуск: python assembly_guide.py
 Размеры в миллиметрах. Места деталей, короба и список проводов берутся из assembly.py.
 """
-from assembly import CELL, CLIP, DUCTS, MAINS, PARTS, XT_H, View, dim_h
+from assembly import CELL, CLIP, DUCTS, MAINS, PARTS, XT_H, View
 from draw import THIN, Sheet, decision, flow, pipe, process, water
 
 BROWN, BLUE, GREEN = "#8a4b14", "#1f5fbf", "#3c8a2e"
@@ -203,39 +203,6 @@ def mains():
     s.save("guide-mains.svg")
 
 
-# ---------------------------------------------------------------- конец провода
-
-def wire_end():
-    s = Sheet(0, 8, 184, 53, "Подготовка конца провода")
-    titles = (("1. Надеть метку,", "снять изоляцию"), ("2. Надеть наконечник,", "жилы у края гильзы"), ("3. Обжать", "и потянуть рукой"), ("4. Вставить до упора,", "затянуть, потянуть"))
-    y = 28
-    for i, t in enumerate(titles):
-        x = 4 + 46 * i
-        lines(s, x + 20, 52, t, 3, "middle", 5)
-        s.path(f"M{x} {y - 3}h18v6h-18", LINE, fill="#fff")                       # изоляция
-        s.path(f"M{x} {y - 3}q-1.5 1.5 0 3t0 3", THIN)
-        s.rect(x + 4, y - 4, 8, 8, LINE, GREY); s.text(x + 8, y + 1.3, "L1", 2.8, "middle")
-        if i == 0:
-            for d in (-1.8, -0.6, 0.6, 1.8):
-                s.line((x + 18, y + d), (x + 34, y + d), w=LINE)
-            dim_h(s, x + 18, x + 34, y + 12, "≈10", y + 3)
-            s.line((x + 8, y - 4), (x + 12, y - 11), (x + 23, y - 11), w=THIN); s.text(x + 13, y - 12, "метка", 2.8)
-        else:
-            s.path(f"M{x + 15} {y - 4.5}h7l3 2.3h12v4.4h-12l-3 2.3h-7z", LINE, fill="#ddd")
-            if i == 1:
-                for d in (-1.2, 0, 1.2):
-                    s.line((x + 25, y + d), (x + 37, y + d), w=THIN, dash="1.2 0.8")
-                dim_h(s, x + 25, x + 37, y + 12, "8", y + 2.2)
-            else:
-                for u in (27, 29.5, 32, 34.5):
-                    s.line((x + u, y - 2.2), (x + u, y + 2.2), w=LINE)
-            if i == 3:
-                s.path(f"M{x + 25} {y - 13}h15v26h-15v-9.6h12.5v-6.8h-12.5z", 0.5, fill="#fff")
-                s.path(f"M{x + 15} {y - 4.5}h7l3 2.3h12v4.4h-12l-3 2.3h-7z", LINE, fill="#ddd")
-                s.rect(x + 29, y - 17, 5, 14.6, LINE, "#fff"); s.line((x + 30, y - 15), (x + 33, y - 15), w=LINE)
-    s.save("guide-wire-end.svg")
-
-
 # ---------------------------------------------------------------- датчики
 
 def level_sensor(s, x, y):
@@ -311,5 +278,4 @@ if __name__ == "__main__":
     stages()
     bench()
     mains()
-    wire_end()
     sensors()
