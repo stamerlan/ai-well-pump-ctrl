@@ -1,0 +1,31 @@
+---
+format:
+  typst:
+    font-paths: typst/fonts
+    filters:
+      - typst/single-file.lua
+    template-partials:
+      - typst/typst-template.typ
+      - typst/typst-show.typ
+      - typst/page.typ
+---
+
+{{< include index.qmd >}}
+
+{{< pagebreak >}}
+
+{{< include parts.qmd >}}
+
+{{< pagebreak >}}
+
+{{< include order-list.qmd >}}
+
+{{< include bom.qmd >}}
+
+<!-- Заголовки страниц выше заменили бы название всего PDF, поэтому оно стоит последним. -->
+
+---
+title: "Контроллер насоса"
+pagetitle: "Контроллер насоса"
+number-offset: 0
+---

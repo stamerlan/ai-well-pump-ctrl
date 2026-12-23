@@ -1,14 +1,23 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - datasheets/*.pdf
 website:
   title: "Контроллер насоса"
+  page-navigation: true
   sidebar:
     style: docked
     search: true
     contents:
       - text: "Описание"
         href: index.qmd
+      - text: "Детали"
+        href: parts.qmd
+      - text: "Перечень для заказа"
+        href: order-list.qmd
+      - text: "Перечень элементов"
+        href: bom.qmd
 lang: ru
 number-sections: true
 crossref:
@@ -18,8 +27,14 @@ crossref:
   fig-prefix: "рисунке"
   tbl-title: "Таблица"
   tbl-prefix: "таблице"
+  eq-prefix: "формуле"
+filters:
+  - site/nbsp.lua
 format:
   html:
+    html-math-method: mathml
+    filters:
+      - site/contents.lua
     theme:
       light: [default, site/light.scss, site/base.scss]
       dark: [default, site/dark.scss, site/base.scss]

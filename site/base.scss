@@ -17,8 +17,31 @@ main .header-section-number { margin-right: 0.3em; }
 /* панель слева */
 #quarto-sidebar { border-right: 1px solid $border-color; }
 #quarto-sidebar .sidebar-title a { font-size: 1.1rem; font-weight: 600; }
-#quarto-sidebar nav[role="doc-toc"] { padding-left: 0; }
-#quarto-sidebar nav[role="doc-toc"] ul a { font-size: 0.92rem; line-height: 1.35; padding-top: 0.25rem; padding-bottom: 0.25rem; }
+
+/* общее содержание: страницы, под ними разделы */
+#quarto-sidebar .sidebar-menu-container > ul::before { content: "Содержание"; display: block; font-weight: 600; margin-bottom: 0.4rem; }
+#quarto-sidebar #toc-title { display: none; }
+#quarto-sidebar .sidebar-item { margin-bottom: 0.6rem; }
+#quarto-sidebar .sidebar-item-container .sidebar-link { font-weight: 600; }
+#quarto-sidebar nav[role="doc-toc"] { padding: 0; margin: 0; }
+#quarto-sidebar nav[role="doc-toc"] > ul, #quarto-sidebar .page-contents { list-style: none; margin: 0.2rem 0 0; padding: 0 0 0 0.6rem; }
+#quarto-sidebar nav[role="doc-toc"] ul ul, #quarto-sidebar .page-contents .level-2 { padding-left: 0.9rem; }
+#quarto-sidebar nav[role="doc-toc"] ul a, #quarto-sidebar .page-contents a {
+  display: block; font-size: 0.92rem; line-height: 1.35; padding: 0.25rem 0 0.25rem 0.6rem; border-left: 1px solid transparent;
+}
+#quarto-sidebar .single nav[role="doc-toc"] > ul > li > a { display: none; }
+#quarto-sidebar .single nav[role="doc-toc"] ul ul, #quarto-sidebar .single .page-contents .level-2 { padding-left: 0; }
+#quarto-sidebar .page-contents a { color: $sidebar-fg; }
+#quarto-sidebar .page-contents a:hover { color: $sidebar-hl; }
+
+/* переход между страницами */
+.page-navigation { border-top: 1px solid $border-color; margin-top: 3rem; padding-top: 1rem; }
+.page-navigation a { color: $body-color !important; display: block; padding: 0.5rem 0.9rem; border: 1px solid $border-color; border-radius: $border-radius; }
+.page-navigation .nav-page-text::before { display: block; font-size: 0.8rem; opacity: 0.75; }
+.page-navigation .nav-page-previous .nav-page-text::before { content: "Предыдущая"; }
+.page-navigation .nav-page-next .nav-page-text::before { content: "Следующая"; }
+.page-navigation .nav-page-text { display: inline-block; vertical-align: middle; }
+main img.sheet { border: 1px solid $border-color; background: #fff; }
 
 /* низ панели всегда на виду, оглавление прокручивается под ним */
 #quarto-sidebar.show { display: flex; flex-direction: column; justify-content: flex-start; padding-bottom: 0; }

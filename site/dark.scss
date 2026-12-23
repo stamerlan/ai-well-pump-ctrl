@@ -13,3 +13,6 @@ $input-color: #dcdcdc;
 /*-- scss:rules --*/
 /* схемы: светлые линии на тёмном фоне */
 main figure.quarto-float-fig img { filter: invert(0.88); border-color: #d0d0d0; }
+/* рисунки деталей: цвета проводов и рычагов должны остаться настоящими */
+main figure.quarto-float-fig img[src*="part-"] { filter: none; background: #fff; border-color: $border-color; }
+main img.sheet { filter: invert(0.88); }

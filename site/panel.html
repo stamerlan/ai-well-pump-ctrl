@@ -1,17 +1,57 @@
 <div class="panel-footer">
-  <a href="kontroller-nasosa.pdf" download="kontroller-nasosa.pdf"><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Скачать PDF</a>
+  <a href="well-pump-controller.pdf" download><i class="bi bi-file-earmark-pdf" aria-hidden="true"></i> Скачать PDF</a>
 </div>
 <script>
-(() => {
-  // низ левой панели: ссылка на PDF и переключатель темы
+document.addEventListener("DOMContentLoaded", () => {
   const sidebar = document.querySelector("#quarto-sidebar");
+  const pages = JSON.parse(document.querySelector("#site-contents").textContent);
+  const file = location.pathname.split("/").pop().replace(/\.html$/, "") || "index";
+  const current = pages.find((p) => p.href === file + ".html") || pages[0];
+
+  // общее содержание: под каждой страницей её разделы
+  const toc = document.querySelector("#TOC");
+  sidebar.querySelectorAll(".sidebar-item").forEach((item) => {
+    const link = item.querySelector("a.sidebar-link");
+    const name = (link.getAttribute("href").split("/").pop() || "index.html").replace(/\.html$/, "");
+    const page = pages.find((p) => p.href === name + ".html");
+    if (!page) return;
+    // на странице один раздел: его номер стоит у самой страницы, повторять название не нужно
+    const chapters = page.sections.filter((s) => s.level === 1);
+    const single = chapters.length === 1;
+    if (single) {
+      (link.querySelector(".menu-text") || link).textContent = chapters[0].number + " " + chapters[0].text;
+      item.classList.add("single");
+    }
+    if (page === current) {
+      // разделы открытой страницы Quarto подсвечивает сам при прокрутке
+      if (toc) item.append(toc);
+      return;
+    }
+    const sections = single ? page.sections.filter((s) => s.level > 1) : page.sections;
+    if (!sections.length) return;
+    const list = document.createElement("ul");
+    list.className = "page-contents";
+    sections.forEach((s) => {
+      const a = document.createElement("a");
+      a.href = page.href + "#" + s.id;
+      a.textContent = s.number + " " + s.text;
+      const li = document.createElement("li");
+      li.className = "level-" + s.level;
+      li.append(a);
+      list.append(li);
+    });
+    item.append(list);
+  });
+
+  // низ левой панели: PDF и переключатель темы
   const footer = document.querySelector(".panel-footer");
   sidebar.append(footer);
   footer.append(sidebar.querySelector(".quarto-color-scheme-toggle"));
+
   // на телефоне закрыть панель после выбора раздела
-  sidebar.querySelectorAll("#TOC a").forEach((a) => a.addEventListener("click", () => {
+  sidebar.querySelectorAll("#TOC a, .page-contents a").forEach((a) => a.addEventListener("click", () => {
     const button = document.querySelector(".quarto-secondary-nav button.quarto-btn-toggle");
     if (button && button.offsetParent && sidebar.classList.contains("show")) button.click();
   }));
-})();
+});
 </script>

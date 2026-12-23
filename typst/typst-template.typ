@@ -26,6 +26,23 @@
     it
   }
 
+  // у ссылки номер раздела берётся по месту рисунка, таблицы или формулы, а не по месту ссылки
+  show ref: it => {
+    let el = it.element
+    if el == none or el.func() not in (figure, math.equation) { return it }
+    let loc = el.location()
+    let count = if el.func() == figure { el.counter } else { counter(math.equation) }
+    let number = numbering("1.1", counter(heading).at(loc).first(), count.at(loc).first())
+    let empty = it.supplement in (auto, none, [])
+    link(loc, if empty { number } else [#it.supplement~#number])
+  }
+  // формула по центру, номер справа: (12.1)
+  show math.equation.where(block: true): it => context {
+    let number = numbering("(1.1)", counter(heading).get().first(), counter(math.equation).get().first())
+    block(width: 100%, above: 4mm, below: 4mm, grid(columns: (1fr, auto, 1fr), align: (left, center, right + horizon), [], math.equation(math.display(it.body)), number))
+  }
+  show heading.where(level: 1): it => { counter(math.equation).update(0); it }
+
   set list(marker: [–], indent: 12.5mm)
   set table(stroke: 0.5pt, inset: (x: 2mm, y: 1.5mm))
   show table: set par(first-line-indent: 0mm, justify: false)
@@ -67,5 +84,16 @@
 
   align(center, text(size: 16pt, weight: "bold", upper(title)))
   v(4mm)
+  align(center, text(weight: "bold")[СОДЕРЖАНИЕ])
+  v(2mm)
+  outline(title: none, depth: 2, indent: 6mm)
+  pagebreak()
   doc
 }
+
+// Чертёж на отдельном листе: размер листа берётся из SVG, рамка и основная надпись в нём уже есть.
+#let sheet(path, heading) = page(width: auto, height: auto, margin: 0mm, numbering: none)[
+  #set par(first-line-indent: 0mm, spacing: 0mm)
+  #place(hide(heading))
+  #image(path)
+]
