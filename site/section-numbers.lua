@@ -1,26 +1,19 @@
--- Дописывает номер раздела к ссылке: [разделе](order-list.qmd#перечень-для-заказа) станет «разделе 14».
--- Номер считается по полю number-offset нужной страницы.
+-- Дописывает номер к ссылке на раздел, пункт, приложение, рисунок или таблицу другой страницы:
+-- [разделе](parts.qmd#выбор-по-узлам) станет «разделе 8», [таблица](assembly-guide.qmd#tbl-bench) станет «таблица П2.4».
+local numbers = require("numbers")
 
-local function number(file, id)
-  local path = pandoc.path.join({ quarto.project.directory or ".", file })
-  local input = assert(io.open(path, "r"))
-  local doc = pandoc.read((input:read("a"):gsub("\r\n", "\n")), "markdown")
-  input:close()
-  local offset = doc.meta["number-offset"]
-  local first = offset and tonumber(pandoc.utils.stringify(offset)) or 0
-  for _, block in ipairs(doc.blocks) do
-    if block.t == "Header" and block.level == 1 then
-      first = first + 1
-      if block.identifier == id then return tostring(first) end
-    end
-  end
-  error("Нет раздела " .. file .. "#" .. id)
-end
+local WORDS = { "^раздел", "^пункт", "^приложени", "^рисун", "^таблиц" }
 
 function Link(link)
-  if not pandoc.utils.stringify(link.content):match("^раздел%S*$") then return nil end
-  local file, id = link.target:match("^([%w%-]+%.qmd)#(.+)$")
-  if not file then return nil end
-  link.content:insert(pandoc.Str("\u{a0}" .. number(file, id)))
-  return link
+  local text = pandoc.utils.stringify(link.content)
+  if text:find("%s") then return nil end
+  for _, word in ipairs(WORDS) do
+    if text:match(word) then
+      local file, id = link.target:match("^([%w%-]+%.qmd)#(.+)$")
+      if not file then return nil end
+      local number = numbers.page(file).ids[id] or error("Нет " .. file .. "#" .. id)
+      link.content:insert(pandoc.Str("\u{a0}" .. number))
+      return link
+    end
+  end
 end

@@ -18,11 +18,27 @@ format:
 
 {{< pagebreak >}}
 
+{{< include calculations.qmd >}}
+
+{{< pagebreak >}}
+
 {{< include schematic.qmd >}}
 
 {{< include assembly.qmd >}}
 
+<!-- Приложения: номера 101, 102 и дальше выводятся как «Приложение 1», «П1.1». -->
+
+```{=typst}
+#counter(heading).update(100)
+```
+
 {{< include order-list.qmd >}}
+
+{{< include assembly-guide.qmd >}}
+
+{{< include user-guide.qmd >}}
+
+{{< include datasheets.qmd >}}
 
 <!-- Заголовки страниц выше заменили бы название всего PDF, поэтому оно стоит последним. -->
 

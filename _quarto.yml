@@ -12,14 +12,22 @@ website:
     contents:
       - text: "Описание"
         href: index.qmd
-      - text: "Детали"
+      - text: "Выбор по узлам"
         href: parts.qmd
+      - text: "Проверочные расчёты"
+        href: calculations.qmd
       - text: "Принципиальная схема"
         href: schematic.qmd
       - text: "Сборочный чертёж"
         href: assembly.qmd
       - text: "Перечень для заказа"
         href: order-list.qmd
+      - text: "Инструкция по сборке"
+        href: assembly-guide.qmd
+      - text: "Инструкция по эксплуатации"
+        href: user-guide.qmd
+      - text: "Даташиты"
+        href: datasheets.qmd
 lang: ru
 number-sections: true
 crossref:
@@ -33,6 +41,8 @@ crossref:
 filters:
   - site/section-numbers.lua
   - site/nbsp.lua
+  - path: site/appendix-numbers.lua
+    at: post-render
 format:
   html:
     html-math-method: mathml

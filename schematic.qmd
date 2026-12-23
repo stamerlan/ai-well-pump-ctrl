@@ -1,6 +1,6 @@
 ---
 pagetitle: "Принципиальная схема"
-number-offset: 11
+number-offset: 9
 ---
 
 # Принципиальная схема

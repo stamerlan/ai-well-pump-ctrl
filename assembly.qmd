@@ -1,6 +1,6 @@
 ---
 pagetitle: "Сборочный чертёж"
-number-offset: 12
+number-offset: 10
 ---
 
 # Сборочный чертёж

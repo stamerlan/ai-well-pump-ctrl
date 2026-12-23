@@ -1,0 +1,28 @@
+---
+pagetitle: "Даташиты"
+number-offset: 103
+---
+
+# Даташиты
+
+Копии документов изготовителей собраны в @tbl-datasheets. Реле и датчики уровня с AliExpress продаются без указания изготовителя, поэтому MY4N и SEN-SSI45 служат только образцами: размеры, ток и выводы купленных деталей нужно сверить с ними.
+
+| Обозн. | Файл | Что внутри | Источник |
+|:------|:----------------|:-------------------------|:-----------|
+| QF1 | [F202-A-16-0,01.pdf](datasheets/F202-A-16-0,01.pdf) | Паспорт изделия ABB | [esvika.ee](https://pood.esvika.ee/ProductSpecifications/Download?id=6818) |
+| QF2 | [mcb4763-2-06C-pro.pdf](datasheets/mcb4763-2-06C-pro.pdf) | Каталог EKF на автоматы ВА 47-63 | [21vek.by](https://cdn21vek.by/img/galleries/609/169/47631p10c45kaproxima_ekf_be111989a223b01c5b5e373c7a3e3b35.pdf) |
+| K2, K3 | [22.32.0.012.4320.pdf](datasheets/22.32.0.012.4320.pdf) | Каталог Finder на серию 22, наш тип 22.32 | [findernet.com](https://cdn.findernet.com/app/uploads/S22RU.pdf) |
+| K1, K4 | [MY4N.pdf](datasheets/MY4N.pdf) | Каталог Omron на реле MY и колодки, образец | [octopart.com](https://datasheet.octopart.com/MYQ4Z-DC24-Omron-datasheet-10910125.pdf) |
+| KT1 | [DH48S-1Z.pdf](datasheets/DH48S-1Z.pdf) | Инструкция Finglai на такой же таймер, у OMCH своей не нашлось | [finglai.com](https://www.finglai.com/att/comp/fl-en/relays/time-relays/DH48S/DH48S.pdf) |
+| SL1, SL2, SL4 | [SEN-SSI45.pdf](datasheets/SEN-SSI45.pdf) | Паспорт датчика Saier, образец | [robu.in](https://robu.in/wp-content/uploads/2024/05/44.SEN-SSI45-Techical-paramenter.pdf) |
+| SL3 | [FS-3.pdf](datasheets/FS-3.pdf) | Руководство UNIPUMP | [dn.ru](https://dn.ru/storage/certificates/unipump/avtomatika/passport-unipump-fs.pdf) |
+| XP3, XS3, XP4, XS4 | [SP13.pdf](datasheets/SP13.pdf) | Каталог Weipu на разъёмы SP13 | [farnell.com](https://www.farnell.com/datasheets/3165736.pdf) |
+| G1 | [HDR-15-12.pdf](datasheets/HDR-15-12.pdf) | Описание Mean Well на серию HDR-15 | [meanwell.com](https://www.meanwell.com/Upload/PDF/HDR-15/HDR-15-SPEC.PDF) |
+| M1 | [BV-0,12-40.pdf](datasheets/BV-0,12-40.pdf) | Руководство на насосы «Ручеёк» и «Малыш-М» БВ 0,12-40 | [voltar.com.ua](https://voltar.com.ua/uploads/files/document/RUCHEEK.pdf) |
+| VD1, VD2 | [1N4007.pdf](datasheets/1N4007.pdf) | Описание onsemi на диоды 1N4001--1N4007 | [onsemi.com](https://www.onsemi.com/pdf/datasheet/1n4001-d.pdf) |
+| -- | [HL-C6-2.pdf](datasheets/HL-C6-2.pdf) | Паспорт Eaton, аналог QF2 | [eaton.com](https://www.eaton.com/dk/da-dk/skuPage.194768.pdf) |
+| -- | [MKP93-N-403017-65.pdf](datasheets/MKP93-N-403017-65.pdf) | Руководство IEK на корпуса ЩМПп, аналог корпуса | [iek.ru](https://cdn-01.iek.ru/media/original/d3bf8798349cf59399ce0beab541930fb24ac12488915f7f434df610053dc692.pdf) |
+
+: Даташиты {#tbl-datasheets tbl-colwidths="[12,30,38,20]"}
+
+На корпус AY-KA даташита нет: [изготовитель](https://aykaelektrik.com.tr/Detay/ABS-Panolar/0/1040) публикует только наружные размеры.
