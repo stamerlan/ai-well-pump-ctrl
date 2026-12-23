@@ -26,15 +26,16 @@ RAILS = ((8, 83, 204), (29, 253, 184))  # x, ось, длина
 TOP, LOW_AXIS = RAILS[0][1], RAILS[1][1]
 
 # ---- детали: x, ширина, высота, ось рейки
-CLIP, CELL, CAP_W = 8, 4.2, 2  # упор, клемма, заглушка
+CLIP, CLIP_H = 9, 45  # упор Rexant 12-2901: ширина вдоль рейки, высота
+CELL, CAP_W = 4.2, 2  # клемма, заглушка
 XT_H = 60.8
 PARTS = {
     "K1": (10, 29.5, 72, TOP), "K4": (47, 29.5, 72, TOP), "KT1": (89, 48, 58, TOP),
-    "XT2": (152, 2 * CLIP + 10 * CELL + CAP_W, XT_H, TOP),
+    "XT2": (148, 2 * CLIP + 10 * CELL + CAP_W, XT_H, TOP),
     "XT1": (29, CLIP + 6 * CELL + CAP_W, XT_H, LOW_AXIS),  # справа клеммы держит QF1, упора нет
-    "QF1": (64.2, 35, 85, LOW_AXIS), "QF2": (99.2, 36, 80, LOW_AXIS),
-    "K2": (141, 17.5, 84, LOW_AXIS), "K3": (167.5, 17.5, 84, LOW_AXIS),  # между K2 и K3 9 мм
-    "G1": (190.5, 17.5, 90, LOW_AXIS),  # по бокам 5 мм, сверху 40 мм, снизу 20 мм для охлаждения
+    "QF1": (65.2, 35, 85, LOW_AXIS), "QF2": (100.2, 36, 80, LOW_AXIS),
+    "K2": (142, 17.5, 84, LOW_AXIS), "K3": (168.5, 17.5, 84, LOW_AXIS),  # между K2 и K3 9 мм
+    "G1": (191.5, 17.5, 90, LOW_AXIS),  # по бокам 5 мм, сверху 40 мм, снизу 20 мм для охлаждения
 }
 # ---- низ корпуса: x от левого края, диаметр отверстия, что стоит
 GLANDS = ((55, 20, "XP1"), (100, 20, "XS1"))                      # кабельные вводы
@@ -345,7 +346,7 @@ def front(s, x, y):
                 p.box(x0 + CLIP + CELL * i, top, CELL, h, THIN)
             p.box(x0 + CLIP + CELL * count, top, CAP_W, h, THIN)
             for u in (x0, x0 + w - CLIP)[:1 if ref == "XT1" else 2]:
-                p.box(u, axis - 22, CLIP, 44, THIN)
+                p.box(u, axis - CLIP_H / 2, CLIP, CLIP_H, THIN)
             mid = x0 + CLIP + CELL * count / 2
             p.box(mid - 9.5, axis - 6, 19, 12, 0, WHITE); p.label(mid, axis, ref, 3)
             p.label(x0 + CLIP + 2, top - 5, "1", 2.5); p.label(x0 + CLIP + CELL * (count - 0.5), top - 5, str(count), 2.5)
@@ -479,7 +480,7 @@ def drawing():
     dim_h(s, p.at(0, 0)[0], p.at(PANEL_W, 0)[0], b.at(0, 383.5)[1], f"{PANEL_W}**", p.at(0, PANEL_H)[1])
     # номера позиций: точка на панели, полка, позиция
     for px, py, sx, key in ((38, 57, 118, "K14"), (75, 57, 118, "K14"), (83, 95, 128, "rail1"), (129, 67, 148, "KT1"),
-                            (181, 57, 158, "XT"), (209, 67, 190, "clip"), (222, 14, 204, "duct")):
+                            (181, 57, 158, "XT"), (205.5, 67, 190, "clip"), (222, 14, 204, "duct")):
         callout(s, *p.at(px, py), sx, 18, POS[key])
     for px, py, sy, key in ((254, 90, 75, "box"), (200, 236, 146, "G1"), (163, 266, 160, "rail2"), (154, 291, 186, "K23"), (180, 291, 186, "K23")):
         callout(s, *p.at(px, py), right + 6, sy, POS[key])

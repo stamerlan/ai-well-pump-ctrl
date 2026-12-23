@@ -3,7 +3,7 @@
 Запуск: python assembly_guide.py
 Размеры в миллиметрах. Места деталей, короба и список проводов берутся из assembly.py.
 """
-from assembly import CELL, CLIP, DUCTS, MAINS, PARTS, RAILS, XT_H, View
+from assembly import CELL, CLIP, CLIP_H, DUCTS, MAINS, PARTS, RAILS, XT_H, View
 from draw import THIN, Sheet, decision, flow, pipe, process, water
 
 BROWN, BLUE, GREEN = "#8a4b14", "#1f5fbf", "#3c8a2e"
@@ -147,7 +147,7 @@ def mains():
     for ref in ("XT1", "QF1", "QF2", "K2", "K3", "G1"):
         x, w, h, axis = PARTS[ref]
         if ref == "XT1":
-            v.box(x, axis - 22, CLIP, 44, THIN)
+            v.box(x, axis - CLIP_H / 2, CLIP, CLIP_H, THIN)
             for i in range(6):
                 v.box(x + CLIP + CELL * i, axis - h / 2, CELL, h, THIN)
                 v.label(x + CLIP + CELL * (i + 0.5), axis - h / 2 + 13, str(i + 1), 2.5)
