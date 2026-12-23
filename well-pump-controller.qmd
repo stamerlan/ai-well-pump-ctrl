@@ -18,9 +18,9 @@ format:
 
 {{< pagebreak >}}
 
-{{< include order-list.qmd >}}
+{{< include schematic.qmd >}}
 
-{{< include bom.qmd >}}
+{{< include order-list.qmd >}}
 
 <!-- Заголовки страниц выше заменили бы название всего PDF, поэтому оно стоит последним. -->
 

@@ -6,14 +6,14 @@
 
 - [index.qmd](index.qmd): описание устройства, разделы 1–7;
 - [parts.qmd](parts.qmd): выбор деталей, испытания и расчёты, разделы 8–11;
-- [order-list.qmd](order-list.qmd): перечень для заказа, раздел 12;
-- [bom.qmd](bom.qmd): лист с перечнем элементов, раздел 13.
+- [schematic.qmd](schematic.qmd): принципиальная схема и перечень элементов, раздел 12;
+- [order-list.qmd](order-list.qmd): перечень для заказа, раздел 13, всегда последний.
 
 Все страницы вместе собирает в один PDF файл [well-pump-controller.qmd](well-pump-controller.qmd).
 
 | Папка | Что внутри |
 |---|---|
-| [schemes](schemes) | Схемы и рисунки в SVG и скрипты, которые их рисуют: `draw.py` схемы, `parts.py` детали, `bom.py` перечень элементов |
+| [schemes](schemes) | Схемы и рисунки в SVG и скрипты, которые их рисуют: `draw.py` схемы, `parts.py` детали, `bom.py` перечень элементов. В [schemes/kicad](schemes/kicad) исходник принципиальной схемы для KiCad 10, перед открытием установите оттуда шрифт `osifontRu.ttf` |
 | [datasheets](datasheets) | Даташиты в PDF, имя файла совпадает с маркировкой детали. Права на них у изготовителей, источники указаны в разделе «Даташиты» |
 | [typst](typst) | Оформление PDF |
 | [site](site) | Оформление сайта: светлая и тёмная темы |
@@ -22,7 +22,7 @@
 
 Установите [Quarto](https://quarto.org). Команда `quarto preview` открывает сайт в браузере, `quarto render` собирает сайт и PDF в папку `_site`.
 
-Чтобы добавить страницу, создайте файл `.qmd`, допишите его в меню в `_quarto.yml` и одной строкой в `well-pump-controller.qmd`. В поле `number-offset` укажите, сколько разделов стоит перед страницей. Содержание на сайте и в PDF соберётся само.
+Чтобы добавить страницу, создайте файл `.qmd`, допишите его в меню в `_quarto.yml` и одной строкой в `well-pump-controller.qmd`. В поле `number-offset` укажите, сколько разделов стоит перед страницей. Номер в ссылке вида `[разделе](parts.qmd#выбор-по-узлам)` допишется сам. Содержание на сайте и в PDF соберётся само.
 
 После правки рисунков запустите нужный скрипт:
 
@@ -31,4 +31,6 @@ pip install fonttools
 python schemes/draw.py
 ```
 
-Шрифт PDF [Liberation Serif](https://github.com/liberationfonts/liberation-fonts) лежит в `typst/fonts` и распространяется по лицензии SIL OFL 1.1. Шрифт схем [osifont](https://github.com/hikikomori82/osifont) распространяется по лицензии GNU GPL 3 с исключением для шрифтов.
+После правки принципиальной схемы в KiCad выведите её в SVG без фона, чёрно-белой, и сохраните как `schemes/schematic.svg`.
+
+Шрифт PDF [Liberation Serif](https://github.com/liberationfonts/liberation-fonts) лежит в `typst/fonts` и распространяется по лицензии SIL OFL 1.1. Шрифт схем [osifont](https://github.com/hikikomori82/osifont) распространяется по лицензии GNU GPL 3 с исключением для шрифтов. `osifontRu.ttf` это тот же шрифт, в него добавлены буквы э и ё.

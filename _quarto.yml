@@ -14,10 +14,10 @@ website:
         href: index.qmd
       - text: "Детали"
         href: parts.qmd
+      - text: "Принципиальная схема"
+        href: schematic.qmd
       - text: "Перечень для заказа"
         href: order-list.qmd
-      - text: "Перечень элементов"
-        href: bom.qmd
 lang: ru
 number-sections: true
 crossref:
@@ -29,6 +29,7 @@ crossref:
   tbl-prefix: "таблице"
   eq-prefix: "формуле"
 filters:
+  - site/section-numbers.lua
   - site/nbsp.lua
 format:
   html:

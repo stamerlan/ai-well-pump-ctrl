@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "gost")(type "KiCad")(uri "${KIPRJMOD}/gost.kicad_sym")(options "")(descr "Обозначения по ГОСТ 2.755-87, 2.756-76")))

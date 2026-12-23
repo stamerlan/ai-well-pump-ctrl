@@ -26,9 +26,13 @@ function Pandoc(doc)
   for _, block in ipairs(doc.blocks) do
     local image = sheet(block)
     if image then
-      local heading = blocks:remove()
+      -- заголовков может быть два, раздела и подраздела, а у второго листа их нет
+      local headings = pandoc.Blocks({})
+      while #blocks > 0 and blocks[#blocks].t == "Header" do
+        headings:insert(1, blocks:remove())
+      end
       blocks:insert(pandoc.RawBlock("typst", '#sheet("' .. image.src .. '")['))
-      blocks:insert(heading)
+      blocks:extend(headings)
       blocks:insert(pandoc.RawBlock("typst", "]"))
     else
       blocks:insert(block)
