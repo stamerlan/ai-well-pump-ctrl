@@ -234,6 +234,29 @@ def cable_float():
     s.save("part-cable-float.svg")
 
 
+def connector():
+    s = Sheet(0, 0, 165, 70, "Разъём датчика")
+    title(s, 40, "Вилка на кабель"); title(s, 125, "Гнездо на панель")
+    v = View(s, 22, 26, 1.0)  # размеры SP13 по каталогу Weipu
+    v.box(-8, 5.5, 10, 7, "#222"); v.box(0, 1.5, 11, 15, BLUE, 1); v.box(11, 2.5, 22, 13, DARK)
+    v.box(33, 0, 15, 18, BLUE, 1)
+    for y in (3.5, 6.5, 9.5, 12.5, 15.5):
+        v.line((34, y), (47, y), w=0.2)
+    for y in (6.5, 11.5):
+        v.box(44, y - 0.8, 7, 1.6, "#d9b44a", lw=0.2)
+    v.width(0, 48, -5, "48")
+    v.height(0, 18, -12, "18")
+    note(s, *v.at(5, 14), 24, "гайка кабеля", 53); note(s, *v.at(50, 11.5), 66, "штыри", 53)
+    v = View(s, 112, 26, 1.0)
+    v.box(-10, 2.5, 10, 13, DARK); v.box(0, -0.75, 3, 19.5, DARK); v.box(3, 0.5, 1.2, 17, "#111")
+    v.box(4.2, -8, 3, 34, LIGHT); v.box(7.2, 0, 3, 18, DARK); v.box(10.2, 2.5, 3, 13, DARK)
+    for y in (6.5, 11.5):
+        v.box(13.2, y - 0.8, 4, 1.6, "#d9b44a", lw=0.2)
+    note(s, *v.at(5.7, 23), 124, "стенка коробки", 57); note(s, *v.at(16.5, 11.5), 134, "под пайку", 45)
+    note(s, *v.at(3.6, 16), 106, "прокладка", 50)
+    s.save("part-connector.svg")
+
+
 def power():
     s = Sheet(0, 0, 165, 72, "Блок питания")
     title(s, 53, "Спереди"); title(s, 136, "Сбоку")
@@ -274,5 +297,5 @@ def enclosure():
 
 
 if __name__ == "__main__":
-    for draw in (protection, contactor, relay, timer, level_sensor, cable_float, power, enclosure):
+    for draw in (protection, contactor, relay, timer, level_sensor, cable_float, connector, power, enclosure):
         draw()

@@ -20,6 +20,8 @@ format:
 
 {{< include schematic.qmd >}}
 
+{{< include assembly.qmd >}}
+
 {{< include order-list.qmd >}}
 
 <!-- Заголовки страниц выше заменили бы название всего PDF, поэтому оно стоит последним. -->

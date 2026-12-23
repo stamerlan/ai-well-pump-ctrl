@@ -822,6 +822,665 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "Гнездо_XS2"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "XS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Value" "SP17, гнездо на панель"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Description" "3 контакта"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(symbol "Гнездо_XS2_1_1"
+			(polyline
+				(pts
+					(xy -1.6 -0.7) (xy 0 0.9) (xy 1.6 -0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Гнездо_XS2_2_1"
+			(polyline
+				(pts
+					(xy -1.6 0.7) (xy 0 -0.9) (xy 1.6 0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 -0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Гнездо_XS2_3_1"
+			(polyline
+				(pts
+					(xy -1.6 0.7) (xy 0 -0.9) (xy 1.6 0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 -0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Гнездо_XS3"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "XS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Value" "SP13, гнездо на панель"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Description" "2 контакта"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(symbol "Гнездо_XS3_1_1"
+			(polyline
+				(pts
+					(xy -1.6 -0.7) (xy 0 0.9) (xy 1.6 -0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Гнездо_XS3_2_1"
+			(polyline
+				(pts
+					(xy -1.6 0.7) (xy 0 -0.9) (xy 1.6 0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 -0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Гнездо_XS4"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "XS"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Value" "SP13, гнездо на панель"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Description" "4 контакта, заняты 1 и 3"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(symbol "Гнездо_XS4_1_1"
+			(polyline
+				(pts
+					(xy -1.6 -0.7) (xy 0 0.9) (xy 1.6 -0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Гнездо_XS4_2_1"
+			(polyline
+				(pts
+					(xy -1.6 0.7) (xy 0 -0.9) (xy 1.6 0.7)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 -0.9)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 	(symbol "Датчик_уровня_замыкающий"
 		(pin_numbers
 			(hide yes)
@@ -5381,6 +6040,665 @@
 					)
 				)
 				(number "4"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Штыри_XP2"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "XP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Value" "SP17, вилка на кабель"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Description" "3 контакта"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(symbol "Штыри_XP2_1_1"
+			(polyline
+				(pts
+					(xy -1.1 -1.5) (xy 0 0.1) (xy 1.1 -1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Штыри_XP2_2_1"
+			(polyline
+				(pts
+					(xy -1.1 1.5) (xy 0 -0.1) (xy 1.1 1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Штыри_XP2_3_1"
+			(polyline
+				(pts
+					(xy -1.1 1.5) (xy 0 -0.1) (xy 1.1 1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Штыри_XP3"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "XP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Value" "SP13, вилка на кабель"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Description" "2 контакта"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(symbol "Штыри_XP3_1_1"
+			(polyline
+				(pts
+					(xy -1.1 -1.5) (xy 0 0.1) (xy 1.1 -1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Штыри_XP3_2_1"
+			(polyline
+				(pts
+					(xy -1.1 1.5) (xy 0 -0.1) (xy 1.1 1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "2'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "Штыри_XP4"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "XP"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Value" "SP13, вилка на кабель"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(property "Description" "4 контакта, заняты 1 и 3"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(face "osifontRu")
+					(size 2.7 2.7)
+				)
+			)
+		)
+		(symbol "Штыри_XP4_1_1"
+			(polyline
+				(pts
+					(xy -1.1 -1.5) (xy 0 0.1) (xy 1.1 -1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 -2.54) (xy 0 0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "1'"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Штыри_XP4_2_1"
+			(polyline
+				(pts
+					(xy -1.1 1.5) (xy 0 -0.1) (xy 1.1 1.5)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0 -0.1)
+				)
+				(stroke
+					(width 0.35)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at 0 2.54 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 2.7 2.7)
+						)
+					)
+				)
+				(number "3'"
 					(effects
 						(font
 							(size 2.7 2.7)

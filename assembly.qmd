@@ -1,0 +1,24 @@
+---
+pagetitle: "Сборочный чертёж"
+number-offset: 12
+---
+
+# Сборочный чертёж
+
+## Чертёж
+
+![](schemes/assembly.svg){.sheet width=100% fig-alt="Сборочный чертёж КН.01 СБ, лист 1"}
+
+## Таблица проводов
+
+![](schemes/wiring.svg){.sheet width=100% fig-alt="Таблица проводов, КН.01 СБ, лист 2"}
+
+## Крепления и разъёмы
+
+![](schemes/mounting.svg){.sheet width=100% fig-alt="Монтаж диодов и разъёмов, КН.01 СБ, лист 3"}
+
+## Спецификация
+
+![](schemes/specification-1.svg){.sheet width=100% fig-alt="Спецификация КН.01, лист 1"}
+
+![](schemes/specification-2.svg){.sheet width=100% fig-alt="Спецификация КН.01, лист 2"}

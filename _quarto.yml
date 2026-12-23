@@ -16,6 +16,8 @@ website:
         href: parts.qmd
       - text: "Принципиальная схема"
         href: schematic.qmd
+      - text: "Сборочный чертёж"
+        href: assembly.qmd
       - text: "Перечень для заказа"
         href: order-list.qmd
 lang: ru
