@@ -12,6 +12,10 @@ format:
 
 {{< include index.qmd >}}
 
+{{< include evaluation.qmd >}}
+
+{{< include measurements.qmd >}}
+
 {{< pagebreak >}}
 
 {{< include parts.qmd >}}

@@ -12,6 +12,10 @@ website:
     contents:
       - text: "Описание"
         href: index.qmd
+      - text: "Оценка и безопасность"
+        href: evaluation.qmd
+      - text: "Измерения на месте"
+        href: measurements.qmd
       - text: "Выбор по узлам"
         href: parts.qmd
       - text: "Проверочные расчёты"

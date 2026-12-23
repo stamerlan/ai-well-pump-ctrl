@@ -4,7 +4,9 @@
 
 Каждый файл становится страницей сайта, нумерация разделов сквозная:
 
-- [index.qmd](index.qmd): описание устройства, разделы 1–7;
+- [index.qmd](index.qmd): описание устройства, разделы 1–4;
+- [evaluation.qmd](evaluation.qmd): оценка конструкции и требования безопасности, разделы 5 и 6;
+- [measurements.qmd](measurements.qmd): измерения на месте, раздел 7;
 - [parts.qmd](parts.qmd): выбор деталей, раздел 8;
 - [calculations.qmd](calculations.qmd): проверочные расчёты, раздел 9;
 - [schematic.qmd](schematic.qmd): принципиальная схема и перечень элементов, раздел 10;
